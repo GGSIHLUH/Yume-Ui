@@ -36,7 +36,7 @@ Melow.Version = "3.0.0"
 
 -- ============================================================ CONFIG
 Melow.Config = {
-	Logo   = "rbxassetid://71806996756637",   -- icon Melow Hub (juga dipakai sebagai icon melayang)
+	Logo   = "rbxassetid://95111391861836",   -- icon Melow Hub (juga dipakai sebagai icon melayang)
 	Folder = "MelowHub",
 	Chat   = { DatabaseUrl = "", Room = "melowchat", Poll = 3, MaxLen = 200, Cooldown = 2 },
 	-- loader icon Lucide (harus mengembalikan tabel dengan fungsi Icon(name)). Bisa kamu ganti sendiri.
